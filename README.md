@@ -13,6 +13,8 @@ python3 -m pip install -r requirements.txt
 # 01_Foundational_Models!
 python3 01_foundational_models.py
 python3 01_1_prompting.py
+python3 02_tools.py
+python3 02_1_tools.py
 
 # Thanks
 Langchain Academy
