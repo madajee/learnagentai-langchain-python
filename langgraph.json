@@ -1,0 +1,11 @@
+{
+    "dependencies": ["langchain",
+    "langchain-google-genai",
+    "tavily-python",
+    "python-dotenv"],
+    "graphs": {
+        "personal_chef": "./05_personal_chef_2.py:agent",
+        "fitness_coach": "./05_fitness_coach_3.py:coach_agent"
+    },
+    "env": ".env"
+  }

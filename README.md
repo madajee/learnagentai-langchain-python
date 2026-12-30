@@ -4,6 +4,10 @@
 python3 -m venv .venv
 source .venv/bin/activate
 
+# Install Langraph Studio
+pip install -U "langgraph-cli[inmem]"
+langgraph dev
+
 # Deactivate  Python Virtual Environment
 deactivate
 
@@ -17,6 +21,7 @@ python3 02_tools.py
 python3 02_1_tools.py
 python3 03_memory.py
 python3 04_multimodal.py
+python3 05_personal_chef_1.py
 
 # Thanks
 Langchain Academy
