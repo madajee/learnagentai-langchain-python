@@ -4,3 +4,6 @@ langchain-google-genai
 langchain-anthropic
 tavily
 ipywidgets
+langchain[mcp]
+requests
+mcp-server-time

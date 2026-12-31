@@ -22,6 +22,9 @@ python3 02_1_tools.py
 python3 03_memory.py
 python3 04_multimodal.py
 python3 05_personal_chef_1.py
+python3 06_mcp.py
+python3 06_mcp_1.py
+python3 06_mcp_travelagent
 
 # Thanks
 Langchain Academy
