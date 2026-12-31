@@ -7,3 +7,4 @@ ipywidgets
 langchain[mcp]
 requests
 mcp-server-time
+langchain-community

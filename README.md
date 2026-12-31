@@ -24,7 +24,12 @@ python3 04_multimodal.py
 python3 05_personal_chef_1.py
 python3 06_mcp.py
 python3 06_mcp_1.py
-python3 06_mcp_travelagent
+python3 06_mcp_travelagent.py
+python3 07_runtime_context_1.py
+python3 07_runtime_state_2.py
+python3 08_multi_agent.py
+python3 09_wedding_planner_1.py
+python3 09_wedding_planner.py
 
 # Thanks
 Langchain Academy
