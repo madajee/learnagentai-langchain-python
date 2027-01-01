@@ -12,7 +12,7 @@ langgraph dev
 deactivate
 
 # Install Dependencies
-python3 -m pip install -r requirements.txt
+z
 
 # 01_Foundational_Models!
 python3 01_foundational_models.py
@@ -30,6 +30,8 @@ python3 07_runtime_state_2.py
 python3 08_multi_agent.py
 python3 09_wedding_planner_1.py
 python3 09_wedding_planner.py
+python3 10_managing_messages_middleware_1.py
+python3 10_managing_messages_middleware_2.py
 
 # Thanks
 Langchain Academy
