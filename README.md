@@ -39,6 +39,7 @@ python3  11_hitl_4.py
 python3  12_dynamic_prompts.py
 python3  12_dynamic_tools.py
 python3  12_dynamic_models.py
+python3 13_email_agent.py
 
 # Thanks
 Langchain Academy
