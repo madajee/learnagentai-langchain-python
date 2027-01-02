@@ -32,6 +32,13 @@ python3 09_wedding_planner_1.py
 python3 09_wedding_planner.py
 python3 10_managing_messages_middleware_1.py
 python3 10_managing_messages_middleware_2.py
+python3  11_hitl_1.py
+python3  11_hitl_2.py
+python3  11_hitl_3.py
+python3  11_hitl_4.py
+python3  12_dynamic_prompts.py
+python3  12_dynamic_tools.py
+python3  12_dynamic_models.py
 
 # Thanks
 Langchain Academy
